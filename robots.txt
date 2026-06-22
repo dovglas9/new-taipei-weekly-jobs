@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dovglas9.github.io/new-taipei-weekly-jobs/sitemap.xml
